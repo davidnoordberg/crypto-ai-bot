@@ -1,14 +1,31 @@
 {
   "bot_id": "allin",
-  "capital_eur": 569.5621695146459,
-  "open_positions": {},
+  "capital_eur": 28.47810847573237,
+  "open_positions": {
+    "DOGE-EUR": {
+      "strategy": "mr",
+      "units": 12384.51237109,
+      "entry_px": 0.043603,
+      "stop_px": 0.039301,
+      "trail_high": 0.043603,
+      "invest": 541.0841,
+      "entry_ts": "2026-12-04T23:26:03.471974+00:00",
+      "regime_at_entry": "bear",
+      "confidence_at_entry": 0.6625,
+      "competitor": "",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.5,
+      "llm_nieuws_sentiment": "neutraal",
+      "llm_reden": "LLM niet beschikbaar"
+    }
+  },
   "total_trades": 5,
   "wins": 1,
   "gross_win": 158.348836054718,
   "gross_loss": 88.7866673352377,
   "win_rate": 20.0,
   "profit_factor": 1.7835,
-  "total_return_pct": 13.9124,
+  "total_return_pct": 13.696,
   "trades": [
     {
       "timestamp": "2026-07-14T14:24:20.358110+00:00",
@@ -189,6 +206,23 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.5,
       "llm_reden": "LLM niet beschikbaar"
+    },
+    {
+      "timestamp": "2026-12-04T23:26:03.471974+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "BUY",
+      "price": 0.043603,
+      "position_size_pct": 95.0,
+      "position_size_eur": 541.0841,
+      "entry_price": 0.043603,
+      "regime": "bear",
+      "strategy": "mr",
+      "confidence_at_entry": 0.6625,
+      "competitor": "",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.5,
+      "llm_nieuws_sentiment": "neutraal",
+      "llm_reden": "LLM niet beschikbaar"
     }
   ],
   "signals": [
@@ -303,8 +337,24 @@
       "block_reason": "niet_gekozen",
       "llm_beslissing": "NIETS",
       "llm_confidence": 0.0
+    },
+    {
+      "timestamp": "2026-12-04T23:26:03.471974+00:00",
+      "ticker": "DOGE-EUR",
+      "regime": "bear",
+      "rsi": 23.63,
+      "macd_hist": -0.000723,
+      "atr_ratio": 4.9332,
+      "volume_ratio": 4.8396,
+      "signal_type": "mr",
+      "conf_score": 0.6625,
+      "is_winner": true,
+      "entry_blocked": false,
+      "block_reason": "",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.5
     }
   ],
-  "portfolio_total": 569.5622,
-  "open_positions_value": 0
+  "portfolio_total": 568.48,
+  "open_positions_value": 540.0019
 }
