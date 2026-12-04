@@ -1,27 +1,29 @@
 {
   "bot_id": "fear",
-  "capital_eur": 281.14135532933415,
+  "capital_eur": 266.0978979748405,
   "open_positions": {
-    "BTC-EUR": {
-      "units": 0.00388398,
-      "entry_px": 48160.0,
-      "stop_px": 43011.118877,
-      "trail_high": 48160.0,
-      "invest": 187.4276,
-      "entry_ts": "2026-12-04T13:57:51.004892+00:00",
+    "ETH-EUR": {
+      "units": 0.13441635,
+      "entry_px": 1317.13,
+      "stop_px": 1145.517165,
+      "trail_high": 1317.13,
+      "invest": 177.3986,
+      "entry_ts": "2026-12-04T23:33:17.905159+00:00",
       "entry_fng": 6,
-      "entry_rsi": 36.25,
+      "entry_rsi": 29.92,
       "size_pct": 40.0
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 10,
+  "cooldown_tickers": [
+    "BTC-EUR"
+  ],
+  "total_trades": 11,
   "wins": 3,
   "gross_win": 22.561177290147146,
-  "gross_loss": 53.991295658307756,
-  "win_rate": 30.0,
-  "profit_factor": 0.4179,
-  "total_return_pct": -6.3612,
+  "gross_loss": 79.06348636290775,
+  "win_rate": 27.2727,
+  "profit_factor": 0.2854,
+  "total_return_pct": -11.3717,
   "trades": [
     {
       "timestamp": "2026-06-19T21:52:16.590526+00:00",
@@ -293,6 +295,32 @@
       "entry_price": 48160.0,
       "entry_fng": 6,
       "entry_rsi": 36.25
+    },
+    {
+      "timestamp": "2026-12-04T23:33:17.905046+00:00",
+      "ticker": "BTC-EUR",
+      "action": "SELL",
+      "price": 41885.0,
+      "position_size_pct": 37.49,
+      "position_size_eur": 187.4276,
+      "entry_price": 48160.0,
+      "exit_price": 41885.0,
+      "pnl_pct": -13.377,
+      "pnl_eur": -25.0722,
+      "exit_reason": "trail_stop",
+      "entry_fng": 6,
+      "exit_fng": 6
+    },
+    {
+      "timestamp": "2026-12-04T23:33:17.905159+00:00",
+      "ticker": "ETH-EUR",
+      "action": "BUY",
+      "price": 1317.13,
+      "position_size_pct": 40.0,
+      "position_size_eur": 177.3986,
+      "entry_price": 1317.13,
+      "entry_fng": 6,
+      "entry_rsi": 29.92
     }
   ],
   "signals": [
@@ -405,8 +433,18 @@
       "invest": 187.4276,
       "size_pct": 40.0,
       "stop_px": 43011.118877
+    },
+    {
+      "timestamp": "2026-12-04T23:33:17.905159+00:00",
+      "ticker": "ETH-EUR",
+      "fng": 6,
+      "rsi": 29.92,
+      "atr": 57.204278,
+      "invest": 177.3986,
+      "size_pct": 40.0,
+      "stop_px": 1145.517165
     }
   ],
-  "portfolio_total": 468.1938,
-  "open_positions_value": 187.0525
+  "portfolio_total": 443.1417,
+  "open_positions_value": 177.0438
 }
