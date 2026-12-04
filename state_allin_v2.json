@@ -1,16 +1,32 @@
 {
   "bot_id": "allin_v2",
-  "capital_eur": 550.1178829622604,
-  "open_positions": {},
+  "capital_eur": 137.5294707405651,
+  "open_positions": {
+    "DOGE-EUR": {
+      "strategy": "mr",
+      "units": 9443.46112417,
+      "entry_px": 0.043603,
+      "stop_px": 0.039301,
+      "trail_high": 0.043603,
+      "invest": 412.5884,
+      "entry_ts": "2026-12-04T23:26:12.397453+00:00",
+      "regime_at_entry": "bear",
+      "confidence_at_entry": 0.6625,
+      "competitor": "",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    }
+  },
   "total_trades": 5,
   "wins": 1,
   "gross_win": 125.6708181114983,
   "gross_loss": 75.55293508074718,
   "win_rate": 20.0,
   "profit_factor": 1.6633,
-  "total_return_pct": 10.0236,
-  "portfolio_total": 550.1179,
-  "open_positions_value": 0,
+  "total_return_pct": 9.8585,
+  "portfolio_total": 549.2927,
+  "open_positions_value": 411.7632,
   "trades": [
     {
       "timestamp": "2026-07-14T14:24:18.943080+00:00",
@@ -186,6 +202,22 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    {
+      "timestamp": "2026-12-04T23:26:12.397453+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "BUY",
+      "price": 0.043603,
+      "position_size_pct": 75.0,
+      "position_size_eur": 412.5884,
+      "entry_price": 0.043603,
+      "regime": "bear",
+      "strategy": "mr",
+      "confidence_at_entry": 0.6625,
+      "competitor": "",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   ],
   "signals": [
@@ -293,6 +325,21 @@
       "entry_blocked": true,
       "llm_beslissing": "NIETS",
       "llm_confidence": 0.0
+    },
+    {
+      "timestamp": "2026-12-04T23:26:12.397453+00:00",
+      "ticker": "DOGE-EUR",
+      "regime": "bear",
+      "rsi": 23.63,
+      "macd_hist": -0.000723,
+      "atr_ratio": 4.9332,
+      "volume_ratio": 4.8396,
+      "signal_type": "mr",
+      "conf_score": 0.6625,
+      "is_winner": true,
+      "entry_blocked": false,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3
     }
   ]
 }
