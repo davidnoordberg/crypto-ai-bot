@@ -1,6 +1,6 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 154.80018012203195,
+  "capital_eur": 240.97230694911195,
   "open_positions": {
     "SOL-EUR": {
       "units": 2.15136537,
@@ -11,20 +11,6 @@
       "entry_ts": "2026-11-20T17:20:28.461008+00:00",
       "entry_fng": 12,
       "entry_rsi": 31.56,
-      "size_pct": 30.0,
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3,
-      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
-    },
-    "BTC-EUR": {
-      "units": 0.00176063,
-      "entry_px": 53723.0,
-      "stop_px": 52172.89242202214,
-      "trail_high": 56062.0,
-      "invest": 94.7756,
-      "entry_ts": "2026-11-21T01:47:30.901460+00:00",
-      "entry_fng": 12,
-      "entry_rsi": 24.63,
       "size_pct": 30.0,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
@@ -45,16 +31,18 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 13,
+  "cooldown_tickers": [
+    "BTC-EUR"
+  ],
+  "total_trades": 14,
   "wins": 3,
   "gross_win": 25.247717886851994,
-  "gross_loss": 73.93547997450639,
-  "win_rate": 23.0769,
-  "profit_factor": 0.3415,
-  "total_return_pct": -7.2455,
-  "portfolio_total": 463.7724,
-  "open_positions_value": 308.9722,
+  "gross_loss": 82.53922983742639,
+  "win_rate": 21.4286,
+  "profit_factor": 0.3059,
+  "total_return_pct": -10.9428,
+  "portfolio_total": 445.2859,
+  "open_positions_value": 204.3136,
   "trades": [
     {
       "timestamp": "2026-06-24T04:55:29.843779+00:00",
@@ -474,6 +462,21 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    {
+      "timestamp": "2026-12-04T01:31:01.983348+00:00",
+      "ticker": "BTC-EUR",
+      "action": "SELL",
+      "price": 49042.0,
+      "position_size_pct": 18.96,
+      "position_size_eur": 94.7756,
+      "entry_price": 53723.0,
+      "exit_price": 49042.0,
+      "pnl_pct": -9.078,
+      "pnl_eur": -8.6037,
+      "exit_reason": "trail_stop",
+      "entry_fng": 12,
+      "exit_fng": 6
     }
   ],
   "signals": [
