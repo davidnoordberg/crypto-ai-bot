@@ -19,8 +19,8 @@
     "DOGE-EUR": {
       "units": 1998.92320492,
       "entry_px": 0.043617,
-      "stop_px": 0.03820094449680089,
-      "trail_high": 0.044325,
+      "stop_px": 0.03901794813503505,
+      "trail_high": 0.04482,
       "invest": 87.3618,
       "entry_ts": "2026-12-04T23:33:13.059025+00:00",
       "entry_fng": 6,
@@ -52,9 +52,9 @@
   "gross_loss": 109.23965300699679,
   "win_rate": 17.6471,
   "profit_factor": 0.2311,
-  "total_return_pct": -14.8629,
-  "portfolio_total": 425.6855,
-  "open_positions_value": 282.9947,
+  "total_return_pct": -14.9144,
+  "portfolio_total": 425.428,
+  "open_positions_value": 282.7371,
   "trades": [
     {
       "timestamp": "2026-06-24T04:55:29.843779+00:00",
