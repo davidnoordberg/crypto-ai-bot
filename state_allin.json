@@ -1,31 +1,14 @@
 {
   "bot_id": "allin",
-  "capital_eur": 28.47810847573237,
-  "open_positions": {
-    "DOGE-EUR": {
-      "strategy": "mr",
-      "units": 12384.51237109,
-      "entry_px": 0.043603,
-      "stop_px": 0.039301,
-      "trail_high": 0.043603,
-      "invest": 541.0841,
-      "entry_ts": "2026-12-04T23:26:03.471974+00:00",
-      "regime_at_entry": "bear",
-      "confidence_at_entry": 0.6625,
-      "competitor": "",
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.5,
-      "llm_nieuws_sentiment": "neutraal",
-      "llm_reden": "LLM niet beschikbaar"
-    }
-  },
-  "total_trades": 5,
-  "wins": 1,
-  "gross_win": 158.348836054718,
+  "capital_eur": 605.2084525030144,
+  "open_positions": {},
+  "total_trades": 6,
+  "wins": 2,
+  "gross_win": 193.9951189653627,
   "gross_loss": 88.7866673352377,
-  "win_rate": 20.0,
-  "profit_factor": 1.7835,
-  "total_return_pct": 16.4602,
+  "win_rate": 33.3333,
+  "profit_factor": 2.185,
+  "total_return_pct": 21.0417,
   "trades": [
     {
       "timestamp": "2026-07-14T14:24:20.358110+00:00",
@@ -223,6 +206,25 @@
       "llm_confidence": 0.5,
       "llm_nieuws_sentiment": "neutraal",
       "llm_reden": "LLM niet beschikbaar"
+    },
+    {
+      "timestamp": "2026-12-07T08:46:08.473645+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "SELL",
+      "price": 0.046662,
+      "position_size_pct": 108.22,
+      "position_size_eur": 541.0841,
+      "entry_price": 0.043603,
+      "exit_price": 0.046662,
+      "pnl_pct": 6.5879,
+      "pnl_eur": 35.6463,
+      "exit_reason": "mr_signal",
+      "regime": "bear",
+      "strategy": "mr",
+      "confidence_at_entry": 0.6625,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.5,
+      "llm_reden": "LLM niet beschikbaar"
     }
   ],
   "signals": [
@@ -355,6 +357,6 @@
       "llm_confidence": 0.5
     }
   ],
-  "portfolio_total": 582.3011,
-  "open_positions_value": 553.823
+  "portfolio_total": 605.2085,
+  "open_positions_value": 0
 }
