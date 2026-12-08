@@ -21,7 +21,7 @@
   "gross_loss": 59.98987294170601,
   "win_rate": 22.2222,
   "profit_factor": 0.7529,
-  "total_return_pct": -2.1538,
+  "total_return_pct": -2.2268,
   "trades": [
     {
       "timestamp": "2026-07-14T14:16:18.650405+00:00",
@@ -449,6 +449,6 @@
       "block_reason": ""
     }
   ],
-  "portfolio_total": 489.2312,
-  "open_positions_value": 198.126
+  "portfolio_total": 488.866,
+  "open_positions_value": 197.7609
 }
