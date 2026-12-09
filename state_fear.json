@@ -5,8 +5,8 @@
     "ETH-EUR": {
       "units": 0.13441635,
       "entry_px": 1317.13,
-      "stop_px": 1237.1625864629061,
-      "trail_high": 1386.72,
+      "stop_px": 1263.3780031078397,
+      "trail_high": 1389.03,
       "invest": 177.3986,
       "entry_ts": "2026-12-04T23:33:17.905159+00:00",
       "entry_fng": 6,
@@ -21,7 +21,7 @@
   "gross_loss": 79.06348636290775,
   "win_rate": 27.2727,
   "profit_factor": 0.2854,
-  "total_return_pct": -11.3867,
+  "total_return_pct": -9.4388,
   "trades": [
     {
       "timestamp": "2026-06-19T21:52:16.590526+00:00",
@@ -443,6 +443,6 @@
       "stop_px": 1145.517165
     }
   ],
-  "portfolio_total": 443.0664,
-  "open_positions_value": 176.9685
+  "portfolio_total": 452.8062,
+  "open_positions_value": 186.7083
 }
