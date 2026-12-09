@@ -1,27 +1,13 @@
 {
-  "capital_eur": 291.1051488395635,
-  "open_positions": {
-    "DOGE-EUR": {
-      "strategy": "mr",
-      "units": 4452.97066394,
-      "entry_px": 0.043495,
-      "stop_px": 0.039193,
-      "trail_high": 0.043495,
-      "invest": 194.0701,
-      "entry_ts": "2026-12-04T23:18:08.620933+00:00",
-      "strength": 0,
-      "regime_at_entry": "bear",
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3
-    }
-  },
-  "total_trades": 9,
-  "wins": 2,
-  "gross_win": 45.165121453231805,
+  "capital_eur": 492.15463689053587,
+  "open_positions": {},
+  "total_trades": 10,
+  "wins": 3,
+  "gross_win": 52.144510276133836,
   "gross_loss": 59.98987294170601,
-  "win_rate": 22.2222,
-  "profit_factor": 0.7529,
-  "total_return_pct": -1.94,
+  "win_rate": 30.0,
+  "profit_factor": 0.8692,
+  "total_return_pct": -1.5691,
   "trades": [
     {
       "timestamp": "2026-07-14T14:16:18.650405+00:00",
@@ -305,6 +291,23 @@
       "strategy": "mr",
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3
+    },
+    {
+      "timestamp": "2026-12-09T17:58:43.648298+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "SELL",
+      "price": 0.04524,
+      "position_size_pct": 38.81,
+      "position_size_eur": 194.0701,
+      "entry_price": 0.043495,
+      "exit_price": 0.04524,
+      "pnl_pct": 3.5963,
+      "pnl_eur": 6.9794,
+      "exit_reason": "mr_signal",
+      "regime": "bear",
+      "strategy": "mr",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3
     }
   ],
   "signals": [
@@ -449,6 +452,6 @@
       "block_reason": ""
     }
   ],
-  "portfolio_total": 490.2999,
-  "open_positions_value": 199.1947
+  "portfolio_total": 492.1546,
+  "open_positions_value": 0
 }
