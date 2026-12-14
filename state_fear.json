@@ -1,6 +1,6 @@
 {
   "bot_id": "fear",
-  "capital_eur": 266.0978979748405,
+  "capital_eur": 159.6587387849043,
   "open_positions": {
     "ETH-EUR": {
       "units": 0.13441635,
@@ -12,6 +12,17 @@
       "entry_fng": 6,
       "entry_rsi": 29.92,
       "size_pct": 40.0
+    },
+    "SOL-EUR": {
+      "units": 2.02493911,
+      "entry_px": 52.459,
+      "stop_px": 49.361541,
+      "trail_high": 52.459,
+      "invest": 106.4392,
+      "entry_ts": "2026-12-14T21:42:57.972024+00:00",
+      "entry_fng": 6,
+      "entry_rsi": 39.9,
+      "size_pct": 40.0
     }
   },
   "cooldown_tickers": [],
@@ -21,7 +32,7 @@
   "gross_loss": 79.06348636290775,
   "win_rate": 27.2727,
   "profit_factor": 0.2854,
-  "total_return_pct": -10.1173,
+  "total_return_pct": -11.2121,
   "trades": [
     {
       "timestamp": "2026-06-19T21:52:16.590526+00:00",
@@ -319,6 +330,17 @@
       "entry_price": 1317.13,
       "entry_fng": 6,
       "entry_rsi": 29.92
+    },
+    {
+      "timestamp": "2026-12-14T21:42:57.972024+00:00",
+      "ticker": "SOL-EUR",
+      "action": "BUY",
+      "price": 52.459,
+      "position_size_pct": 40.0,
+      "position_size_eur": 106.4392,
+      "entry_price": 52.459,
+      "entry_fng": 6,
+      "entry_rsi": 39.9
     }
   ],
   "signals": [
@@ -441,8 +463,18 @@
       "invest": 177.3986,
       "size_pct": 40.0,
       "stop_px": 1145.517165
+    },
+    {
+      "timestamp": "2026-12-14T21:42:57.972024+00:00",
+      "ticker": "SOL-EUR",
+      "fng": 6,
+      "rsi": 39.9,
+      "atr": 1.032486,
+      "invest": 106.4392,
+      "size_pct": 40.0,
+      "stop_px": 49.361541
     }
   ],
-  "portfolio_total": 449.4136,
-  "open_positions_value": 183.3157
+  "portfolio_total": 443.9396,
+  "open_positions_value": 284.2809
 }
