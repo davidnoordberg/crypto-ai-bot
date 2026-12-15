@@ -1,6 +1,6 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 142.69086967338703,
+  "capital_eur": 143.10426085613494,
   "open_positions": {
     "SOL-EUR": {
       "units": 2.34262912,
@@ -30,31 +30,33 @@
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     },
-    "BTC-EUR": {
-      "units": 0.00146543,
-      "entry_px": 41647.0,
-      "stop_px": 42512.79759821914,
-      "trail_high": 46736.0,
-      "invest": 61.1532,
-      "entry_ts": "2026-12-05T08:30:15.216482+00:00",
-      "entry_fng": 9,
-      "entry_rsi": 24.72,
+    "ETH-EUR": {
+      "units": 0.04684684,
+      "entry_px": 1306.55,
+      "stop_px": 1215.922865,
+      "trail_high": 1306.55,
+      "invest": 61.3304,
+      "entry_ts": "2026-12-15T19:52:05.583327+00:00",
+      "entry_fng": 5,
+      "entry_rsi": 42.85,
       "size_pct": 30.0,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 17,
-  "wins": 3,
-  "gross_win": 25.247717886851994,
+  "cooldown_tickers": [
+    "BTC-EUR"
+  ],
+  "total_trades": 18,
+  "wins": 4,
+  "gross_win": 25.838436969372,
   "gross_loss": 109.23965300699679,
-  "win_rate": 17.6471,
-  "profit_factor": 0.2311,
-  "total_return_pct": -16.9436,
-  "portfolio_total": 415.2818,
-  "open_positions_value": 272.591,
+  "win_rate": 22.2222,
+  "profit_factor": 0.2365,
+  "total_return_pct": -17.9548,
+  "portfolio_total": 410.2258,
+  "open_positions_value": 267.1215,
   "trades": [
     {
       "timestamp": "2026-06-24T04:55:29.843779+00:00",
@@ -590,6 +592,35 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    {
+      "timestamp": "2026-12-15T19:52:05.583170+00:00",
+      "ticker": "BTC-EUR",
+      "action": "SELL",
+      "price": 42218.0,
+      "position_size_pct": 12.23,
+      "position_size_eur": 61.1532,
+      "entry_price": 41647.0,
+      "exit_price": 42218.0,
+      "pnl_pct": 0.966,
+      "pnl_eur": 0.5907,
+      "exit_reason": "trail_stop",
+      "entry_fng": 9,
+      "exit_fng": 5
+    },
+    {
+      "timestamp": "2026-12-15T19:52:05.583327+00:00",
+      "ticker": "ETH-EUR",
+      "action": "BUY",
+      "price": 1306.55,
+      "position_size_pct": 30.0,
+      "position_size_eur": 61.3304,
+      "entry_price": 1306.55,
+      "entry_fng": 5,
+      "entry_rsi": 42.85,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   ],
   "signals": [
@@ -849,6 +880,19 @@
       "invest": 61.1532,
       "size_pct": 30.0,
       "stop_px": 35601.08561,
+      "entry_blocked": false,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3
+    },
+    {
+      "timestamp": "2026-12-15T19:52:05.583327+00:00",
+      "ticker": "ETH-EUR",
+      "fng": 5,
+      "rsi": 42.85,
+      "atr": 30.209045,
+      "invest": 61.3304,
+      "size_pct": 30.0,
+      "stop_px": 1215.922865,
       "entry_blocked": false,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3
