@@ -1,21 +1,7 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 156.92182630268957,
+  "capital_eur": 275.1750268305103,
   "open_positions": {
-    "SOL-EUR": {
-      "units": 2.34262912,
-      "entry_px": 53.168,
-      "stop_px": 51.22411092758495,
-      "trail_high": 57.731,
-      "invest": 124.8025,
-      "entry_ts": "2026-12-04T23:33:13.059025+00:00",
-      "entry_fng": 6,
-      "entry_rsi": 25.36,
-      "size_pct": 30.0,
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3,
-      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
-    },
     "ETH-EUR": {
       "units": 0.04684684,
       "entry_px": 1306.55,
@@ -33,8 +19,8 @@
     "BTC-EUR": {
       "units": 0.00164605,
       "entry_px": 40775.0,
-      "stop_px": 37772.808871,
-      "trail_high": 40775.0,
+      "stop_px": 38099.22852593095,
+      "trail_high": 41121.0,
       "invest": 67.2522,
       "entry_ts": "2026-12-16T09:21:11.919258+00:00",
       "entry_fng": 6,
@@ -46,17 +32,17 @@
     }
   },
   "cooldown_tickers": [
-    "DOGE-EUR"
+    "SOL-EUR"
   ],
-  "total_trades": 19,
+  "total_trades": 20,
   "wins": 4,
   "gross_win": 25.838436969372,
-  "gross_loss": 115.53163331685656,
-  "win_rate": 21.0526,
-  "profit_factor": 0.2236,
-  "total_return_pct": -19.2452,
-  "portfolio_total": 403.7742,
-  "open_positions_value": 246.8524,
+  "gross_loss": 122.08094284119576,
+  "win_rate": 20.0,
+  "profit_factor": 0.2117,
+  "total_return_pct": -19.5762,
+  "portfolio_total": 402.1188,
+  "open_positions_value": 126.9438,
   "trades": [
     {
       "timestamp": "2026-06-24T04:55:29.843779+00:00",
@@ -650,6 +636,21 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    {
+      "timestamp": "2026-12-16T21:25:27.385230+00:00",
+      "ticker": "SOL-EUR",
+      "action": "SELL",
+      "price": 50.58,
+      "position_size_pct": 24.96,
+      "position_size_eur": 124.8025,
+      "entry_price": 53.168,
+      "exit_price": 50.58,
+      "pnl_pct": -5.2477,
+      "pnl_eur": -6.5493,
+      "exit_reason": "trail_stop",
+      "entry_fng": 6,
+      "exit_fng": 6
     }
   ],
   "signals": [
@@ -938,6 +939,17 @@
       "entry_blocked": false,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3
+    },
+    {
+      "timestamp": "2026-12-16T21:25:27.385417+00:00",
+      "ticker": "DOGE-EUR",
+      "fng": 6,
+      "rsi": 37.06,
+      "atr": 0.000922,
+      "size_pct": 40.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.9
     }
   ]
 }
