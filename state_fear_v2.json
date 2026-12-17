@@ -5,8 +5,8 @@
     "ETH-EUR": {
       "units": 0.04684684,
       "entry_px": 1306.55,
-      "stop_px": 1220.200859415836,
-      "trail_high": 1315.14,
+      "stop_px": 1261.7159235174584,
+      "trail_high": 1364.27,
       "invest": 61.3304,
       "entry_ts": "2026-12-15T19:52:05.583327+00:00",
       "entry_fng": 5,
@@ -19,8 +19,8 @@
     "BTC-EUR": {
       "units": 0.00164605,
       "entry_px": 40775.0,
-      "stop_px": 39302.26375252253,
-      "trail_high": 42276.0,
+      "stop_px": 39302.888140104544,
+      "trail_high": 42326.0,
       "invest": 67.2522,
       "entry_ts": "2026-12-16T09:21:11.919258+00:00",
       "entry_fng": 6,
@@ -38,9 +38,9 @@
   "gross_loss": 122.08094284119576,
   "win_rate": 20.0,
   "profit_factor": 0.2117,
-  "total_return_pct": -18.7253,
-  "portfolio_total": 406.3736,
-  "open_positions_value": 131.1986,
+  "total_return_pct": -18.2485,
+  "portfolio_total": 408.7575,
+  "open_positions_value": 133.5825,
   "trades": [
     {
       "timestamp": "2026-06-24T04:55:29.843779+00:00",
