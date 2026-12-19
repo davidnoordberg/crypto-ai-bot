@@ -2,10 +2,7 @@
   "bot_id": "fear",
   "capital_eur": 471.45433900878214,
   "open_positions": {},
-  "cooldown_tickers": [
-    "ETH-EUR",
-    "SOL-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 13,
   "wins": 5,
   "gross_win": 50.5190140670349,
