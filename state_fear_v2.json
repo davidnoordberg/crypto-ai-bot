@@ -1,26 +1,12 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 275.1750268305103,
+  "capital_eur": 344.1050605759391,
   "open_positions": {
-    "ETH-EUR": {
-      "units": 0.04684684,
-      "entry_px": 1306.55,
-      "stop_px": 1292.8143940447508,
-      "trail_high": 1396.74,
-      "invest": 61.3304,
-      "entry_ts": "2026-12-15T19:52:05.583327+00:00",
-      "entry_fng": 5,
-      "entry_rsi": 42.85,
-      "size_pct": 30.0,
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3,
-      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
-    },
     "BTC-EUR": {
       "units": 0.00164605,
       "entry_px": 40775.0,
-      "stop_px": 39675.717710687706,
-      "trail_high": 42591.0,
+      "stop_px": 41191.97999059314,
+      "trail_high": 44169.0,
       "invest": 67.2522,
       "entry_ts": "2026-12-16T09:21:11.919258+00:00",
       "entry_fng": 6,
@@ -31,16 +17,18 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 20,
-  "wins": 4,
-  "gross_win": 25.838436969372,
+  "cooldown_tickers": [
+    "ETH-EUR"
+  ],
+  "total_trades": 21,
+  "wins": 5,
+  "gross_win": 33.4380711128008,
   "gross_loss": 122.08094284119576,
-  "win_rate": 20.0,
-  "profit_factor": 0.2117,
-  "total_return_pct": -17.857,
-  "portfolio_total": 410.7148,
-  "open_positions_value": 135.5398,
+  "win_rate": 23.8095,
+  "profit_factor": 0.2739,
+  "total_return_pct": -16.6381,
+  "portfolio_total": 416.8094,
+  "open_positions_value": 72.7044,
   "trades": [
     {
       "timestamp": "2026-06-24T04:55:29.843779+00:00",
@@ -649,6 +637,21 @@
       "exit_reason": "trail_stop",
       "entry_fng": 6,
       "exit_fng": 6
+    },
+    {
+      "timestamp": "2026-12-19T05:46:05.071032+00:00",
+      "ticker": "ETH-EUR",
+      "action": "SELL",
+      "price": 1474.34,
+      "position_size_pct": 12.27,
+      "position_size_eur": 61.3304,
+      "entry_price": 1306.55,
+      "exit_price": 1474.34,
+      "pnl_pct": 12.3913,
+      "pnl_eur": 7.5996,
+      "exit_reason": "rsi_exit:71",
+      "entry_fng": 5,
+      "exit_fng": 12
     }
   ],
   "signals": [
