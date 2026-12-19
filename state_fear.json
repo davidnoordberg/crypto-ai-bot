@@ -1,38 +1,18 @@
 {
   "bot_id": "fear",
-  "capital_eur": 159.6587387849043,
-  "open_positions": {
-    "ETH-EUR": {
-      "units": 0.13441635,
-      "entry_px": 1317.13,
-      "stop_px": 1292.784394044751,
-      "trail_high": 1396.71,
-      "invest": 177.3986,
-      "entry_ts": "2026-12-04T23:33:17.905159+00:00",
-      "entry_fng": 6,
-      "entry_rsi": 29.92,
-      "size_pct": 40.0
-    },
-    "SOL-EUR": {
-      "units": 2.02493911,
-      "entry_px": 52.459,
-      "stop_px": 50.47716695109833,
-      "trail_high": 53.933,
-      "invest": 106.4392,
-      "entry_ts": "2026-12-14T21:42:57.972024+00:00",
-      "entry_fng": 6,
-      "entry_rsi": 39.9,
-      "size_pct": 40.0
-    }
-  },
-  "cooldown_tickers": [],
-  "total_trades": 11,
-  "wins": 3,
-  "gross_win": 22.561177290147146,
+  "capital_eur": 471.45433900878214,
+  "open_positions": {},
+  "cooldown_tickers": [
+    "ETH-EUR",
+    "SOL-EUR"
+  ],
+  "total_trades": 13,
+  "wins": 5,
+  "gross_win": 50.5190140670349,
   "gross_loss": 79.06348636290775,
-  "win_rate": 27.2727,
-  "profit_factor": 0.2854,
-  "total_return_pct": -8.8306,
+  "win_rate": 38.4615,
+  "profit_factor": 0.639,
+  "total_return_pct": -5.7091,
   "trades": [
     {
       "timestamp": "2026-06-19T21:52:16.590526+00:00",
@@ -341,6 +321,36 @@
       "entry_price": 52.459,
       "entry_fng": 6,
       "entry_rsi": 39.9
+    },
+    {
+      "timestamp": "2026-12-19T05:46:06.554765+00:00",
+      "ticker": "ETH-EUR",
+      "action": "SELL",
+      "price": 1474.34,
+      "position_size_pct": 35.48,
+      "position_size_eur": 177.3986,
+      "entry_price": 1317.13,
+      "exit_price": 1474.34,
+      "pnl_pct": 11.4885,
+      "pnl_eur": 20.3804,
+      "exit_reason": "rsi_exit:71",
+      "entry_fng": 6,
+      "exit_fng": 12
+    },
+    {
+      "timestamp": "2026-12-19T05:46:06.554765+00:00",
+      "ticker": "SOL-EUR",
+      "action": "SELL",
+      "price": 56.419,
+      "position_size_pct": 21.29,
+      "position_size_eur": 106.4392,
+      "entry_price": 52.459,
+      "exit_price": 56.419,
+      "pnl_pct": 7.119,
+      "pnl_eur": 7.5774,
+      "exit_reason": "rsi_exit:69",
+      "entry_fng": 6,
+      "exit_fng": 12
     }
   ],
   "signals": [
@@ -475,6 +485,6 @@
       "stop_px": 49.361541
     }
   ],
-  "portfolio_total": 455.847,
-  "open_positions_value": 296.1883
+  "portfolio_total": 471.4543,
+  "open_positions_value": 0
 }
