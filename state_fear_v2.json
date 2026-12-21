@@ -24,9 +24,9 @@
   "gross_loss": 122.08094284119576,
   "win_rate": 23.8095,
   "profit_factor": 0.2739,
-  "total_return_pct": -17.0286,
-  "portfolio_total": 414.8572,
-  "open_positions_value": 70.7522,
+  "total_return_pct": -17.3884,
+  "portfolio_total": 413.0581,
+  "open_positions_value": 68.953,
   "trades": [
     {
       "timestamp": "2026-06-24T04:55:29.843779+00:00",
@@ -949,6 +949,17 @@
       "entry_blocked": true,
       "llm_beslissing": "NIETS",
       "llm_confidence": 0.9
+    },
+    {
+      "timestamp": "2026-12-21T18:15:15.610849+00:00",
+      "ticker": "SOL-EUR",
+      "fng": 14,
+      "rsi": 42.55,
+      "atr": 1.116086,
+      "size_pct": 30.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.78
     }
   ]
 }
