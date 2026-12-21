@@ -1,7 +1,19 @@
 {
   "bot_id": "fear",
-  "capital_eur": 471.45433900878214,
-  "open_positions": {},
+  "capital_eur": 330.0180373061475,
+  "open_positions": {
+    "BTC-EUR": {
+      "units": 0.00336962,
+      "entry_px": 41890.0,
+      "stop_px": 39368.88781,
+      "trail_high": 41890.0,
+      "invest": 141.4363,
+      "entry_ts": "2026-12-21T18:14:31.599281+00:00",
+      "entry_fng": 14,
+      "entry_rsi": 39.37,
+      "size_pct": 30.0
+    }
+  },
   "cooldown_tickers": [],
   "total_trades": 13,
   "wins": 5,
@@ -9,7 +21,7 @@
   "gross_loss": 79.06348636290775,
   "win_rate": 38.4615,
   "profit_factor": 0.639,
-  "total_return_pct": -5.7091,
+  "total_return_pct": -5.7657,
   "trades": [
     {
       "timestamp": "2026-06-19T21:52:16.590526+00:00",
@@ -348,6 +360,17 @@
       "exit_reason": "rsi_exit:69",
       "entry_fng": 6,
       "exit_fng": 12
+    },
+    {
+      "timestamp": "2026-12-21T18:14:31.599281+00:00",
+      "ticker": "BTC-EUR",
+      "action": "BUY",
+      "price": 41890.0,
+      "position_size_pct": 30.0,
+      "position_size_eur": 141.4363,
+      "entry_price": 41890.0,
+      "entry_fng": 14,
+      "entry_rsi": 39.37
     }
   ],
   "signals": [
@@ -480,8 +503,18 @@
       "invest": 106.4392,
       "size_pct": 40.0,
       "stop_px": 49.361541
+    },
+    {
+      "timestamp": "2026-12-21T18:14:31.599281+00:00",
+      "ticker": "BTC-EUR",
+      "fng": 14,
+      "rsi": 39.37,
+      "atr": 840.37073,
+      "invest": 141.4363,
+      "size_pct": 30.0,
+      "stop_px": 39368.88781
     }
   ],
-  "portfolio_total": 471.4543,
-  "open_positions_value": 0
+  "portfolio_total": 471.1714,
+  "open_positions_value": 141.1534
 }
