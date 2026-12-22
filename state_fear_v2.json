@@ -24,9 +24,9 @@
   "gross_loss": 122.08094284119576,
   "win_rate": 23.8095,
   "profit_factor": 0.2739,
-  "total_return_pct": -17.229,
-  "portfolio_total": 413.8548,
-  "open_positions_value": 69.7497,
+  "total_return_pct": -17.2514,
+  "portfolio_total": 413.7429,
+  "open_positions_value": 69.6378,
   "trades": [
     {
       "timestamp": "2026-06-24T04:55:29.843779+00:00",
@@ -960,6 +960,28 @@
       "entry_blocked": true,
       "llm_beslissing": "NIETS",
       "llm_confidence": 0.78
+    },
+    {
+      "timestamp": "2026-12-22T12:09:22.858614+00:00",
+      "ticker": "ETH-EUR",
+      "fng": 12,
+      "rsi": 44.9,
+      "atr": 33.692324,
+      "size_pct": 30.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.9
+    },
+    {
+      "timestamp": "2026-12-22T12:09:22.858614+00:00",
+      "ticker": "SOL-EUR",
+      "fng": 12,
+      "rsi": 43.89,
+      "atr": 1.085732,
+      "size_pct": 30.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.75
     }
   ]
 }
