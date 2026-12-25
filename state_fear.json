@@ -2,9 +2,7 @@
   "bot_id": "fear",
   "capital_eur": 488.0835216684275,
   "open_positions": {},
-  "cooldown_tickers": [
-    "BTC-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 14,
   "wins": 6,
   "gross_win": 67.1482440293149,
