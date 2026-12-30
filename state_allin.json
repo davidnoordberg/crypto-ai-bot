@@ -355,6 +355,22 @@
       "block_reason": "",
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.5
+    },
+    {
+      "timestamp": "2026-12-30T06:59:01.555457+00:00",
+      "ticker": "SOL-EUR",
+      "regime": "neutraal",
+      "rsi": 55.23,
+      "macd_hist": 0.032152,
+      "atr_ratio": 1.6122,
+      "volume_ratio": 1.3862,
+      "signal_type": "v4",
+      "conf_score": 0.3564,
+      "is_winner": true,
+      "entry_blocked": true,
+      "block_reason": "Extreme Fear (10/10) + bearish macro nieuws (ETF shutdowns, regulatory pressure) + prijsdaling onder MA200 met dalende trend maken dit een ALL-IN setup veel te risicovol. De bullish candle alleen kan niet tegen deze negatieve confluence opwegen.",
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.85
     }
   ],
   "portfolio_total": 605.2085,
