@@ -450,6 +450,20 @@
       "llm_confidence": 0.3,
       "entry_blocked": false,
       "block_reason": ""
+    },
+    {
+      "timestamp": "2026-12-30T06:41:33.230097+00:00",
+      "ticker": "SOL-EUR",
+      "regime": "neutraal",
+      "rsi": 54.68,
+      "macd_hist": 0.027429,
+      "atr_ratio": 1.6143,
+      "volume_ratio": 1.3209,
+      "signal_type": "v4",
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.82,
+      "entry_blocked": true,
+      "block_reason": "De extreme bearish sentiment (-0.75) met hoge vertrouwen (0.85) en negatieve macro-factoren (ETF sluiting, regelgeving, fear index) overweegt de zwakke technische signalen. Het risico-rendement profiel is ongunstig gegeven de huidige extreme fear marktomstandigheden."
     }
   ],
   "portfolio_total": 492.1546,
