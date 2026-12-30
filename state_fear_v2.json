@@ -1114,6 +1114,17 @@
       "entry_blocked": true,
       "llm_beslissing": "NIETS",
       "llm_confidence": 0.78
+    },
+    {
+      "timestamp": "2026-12-30T07:22:07.968069+00:00",
+      "ticker": "DOGE-EUR",
+      "fng": 10,
+      "rsi": 42.12,
+      "atr": 0.000771,
+      "size_pct": 30.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.78
     }
   ]
 }
