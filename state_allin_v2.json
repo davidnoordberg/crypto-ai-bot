@@ -343,6 +343,21 @@
       "entry_blocked": false,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3
+    },
+    {
+      "timestamp": "2026-12-30T06:59:18.373351+00:00",
+      "ticker": "SOL-EUR",
+      "regime": "neutraal",
+      "rsi": 55.23,
+      "macd_hist": 0.032152,
+      "atr_ratio": 1.6122,
+      "volume_ratio": 1.3862,
+      "signal_type": "v4",
+      "conf_score": 0.3564,
+      "is_winner": true,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.9
     }
   ]
 }
