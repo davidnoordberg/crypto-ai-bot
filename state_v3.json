@@ -1,14 +1,30 @@
 {
   "bot_id": "v3",
-  "capital_eur": 486.99845231902043,
-  "open_positions": {},
+  "capital_eur": 292.19907139141225,
+  "open_positions": {
+    "SOL-EUR": {
+      "strategy": "v4",
+      "units": 3.43080122,
+      "entry_px": 56.666,
+      "stop_px": 53.030111,
+      "trail_high": 56.666,
+      "invest": 194.7994,
+      "entry_ts": "2026-12-30T06:15:41.667149+00:00",
+      "strength": 1,
+      "regime_at_entry": "neutraal",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.5,
+      "llm_nieuws_sentiment": "neutraal",
+      "llm_reden": "LLM niet beschikbaar"
+    }
+  },
   "total_trades": 9,
   "wins": 2,
   "gross_win": 33.151724639871695,
   "gross_loss": 46.153272539313974,
   "win_rate": 22.2222,
   "profit_factor": 0.7183,
-  "total_return_pct": -2.6003,
+  "total_return_pct": -2.6782,
   "trades": [
     {
       "timestamp": "2026-07-14T14:12:08.710365+00:00",
@@ -315,6 +331,21 @@
       "llm_confidence": 0.5,
       "llm_nieuws_sentiment": "neutraal",
       "llm_reden": "LLM niet beschikbaar"
+    },
+    {
+      "timestamp": "2026-12-30T06:15:41.667149+00:00",
+      "ticker": "SOL-EUR",
+      "action": "BUY",
+      "price": 56.666,
+      "position_size_pct": 40.0,
+      "position_size_eur": 194.7994,
+      "entry_price": 56.666,
+      "regime": "neutraal",
+      "strategy": "v4",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.5,
+      "llm_nieuws_sentiment": "neutraal",
+      "llm_reden": "LLM niet beschikbaar"
     }
   ],
   "signals": [
@@ -461,8 +492,24 @@
       "llm_confidence": 0.5,
       "entry_blocked": false,
       "block_reason": ""
+    },
+    {
+      "timestamp": "2026-12-30T06:15:41.667149+00:00",
+      "ticker": "SOL-EUR",
+      "regime": "neutraal",
+      "rsi": 56.4,
+      "macd_hist": 0.042618,
+      "atr_ratio": 1.6041,
+      "volume_ratio": 1.1215,
+      "ma200_slope": -0.7008,
+      "trailing_stop": 0.0,
+      "signal_type": "v4",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.5,
+      "entry_blocked": false,
+      "block_reason": ""
     }
   ],
-  "portfolio_total": 486.9985,
-  "open_positions_value": 0
+  "portfolio_total": 486.6089,
+  "open_positions_value": 194.4098
 }
