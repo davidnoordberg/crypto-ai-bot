@@ -5,8 +5,8 @@
       "strategy": "v4",
       "units": 6.33541009,
       "entry_px": 5.2473,
-      "stop_px": 5.0278806388898865,
-      "trail_high": 5.2746,
+      "stop_px": 5.147101436079095,
+      "trail_high": 5.4323,
       "invest": 33.3104,
       "entry_ts": "2026-12-30T05:58:15.689584+00:00",
       "strength": 0,
@@ -21,7 +21,7 @@
   "gross_loss": 31.17335273738575,
   "win_rate": 22.7273,
   "profit_factor": 0.2257,
-  "total_return_pct": -4.8776,
+  "total_return_pct": -4.6063,
   "trades": [
     {
       "timestamp": "2026-07-08T03:35:28.682123+00:00",
@@ -1021,6 +1021,6 @@
       "block_reason": ""
     }
   ],
-  "portfolio_total": 475.6121,
-  "open_positions_value": 33.0594
+  "portfolio_total": 476.9685,
+  "open_positions_value": 34.4158
 }
