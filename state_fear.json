@@ -1,27 +1,29 @@
 {
   "bot_id": "fear",
-  "capital_eur": 390.466817334742,
+  "capital_eur": 384.4171269512049,
   "open_positions": {
-    "DOGE-EUR": {
-      "units": 2136.90438528,
-      "entry_px": 0.04559,
-      "stop_px": 0.043294,
-      "trail_high": 0.04559,
-      "invest": 97.6167,
-      "entry_ts": "2026-12-27T00:08:20.253925+00:00",
-      "entry_fng": 16,
-      "entry_rsi": 44.51,
+    "BTC-EUR": {
+      "units": 0.00210879,
+      "entry_px": 45482.0,
+      "stop_px": 43123.213098,
+      "trail_high": 45482.0,
+      "invest": 96.1043,
+      "entry_ts": "2027-01-01T22:28:28.097463+00:00",
+      "entry_fng": 19,
+      "entry_rsi": 41.13,
       "size_pct": 20.0
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 14,
+  "cooldown_tickers": [
+    "DOGE-EUR"
+  ],
+  "total_trades": 15,
   "wins": 6,
   "gross_win": 67.1482440293149,
-  "gross_loss": 79.06348636290775,
-  "win_rate": 42.8571,
-  "profit_factor": 0.8493,
-  "total_return_pct": -2.9519,
+  "gross_loss": 86.62559933355882,
+  "win_rate": 40.0,
+  "profit_factor": 0.7752,
+  "total_return_pct": -3.9342,
   "trades": [
     {
       "timestamp": "2026-06-19T21:52:16.590526+00:00",
@@ -397,6 +399,32 @@
       "entry_price": 0.04559,
       "entry_fng": 16,
       "entry_rsi": 44.51
+    },
+    {
+      "timestamp": "2027-01-01T22:28:28.097365+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "SELL",
+      "price": 0.042227,
+      "position_size_pct": 19.52,
+      "position_size_eur": 97.6167,
+      "entry_price": 0.04559,
+      "exit_price": 0.042227,
+      "pnl_pct": -7.7467,
+      "pnl_eur": -7.5621,
+      "exit_reason": "trail_stop",
+      "entry_fng": 16,
+      "exit_fng": 19
+    },
+    {
+      "timestamp": "2027-01-01T22:28:28.097463+00:00",
+      "ticker": "BTC-EUR",
+      "action": "BUY",
+      "price": 45482.0,
+      "position_size_pct": 20.0,
+      "position_size_eur": 96.1043,
+      "entry_price": 45482.0,
+      "entry_fng": 19,
+      "entry_rsi": 41.13
     }
   ],
   "signals": [
@@ -549,8 +577,18 @@
       "invest": 97.6167,
       "size_pct": 20.0,
       "stop_px": 0.043294
+    },
+    {
+      "timestamp": "2027-01-01T22:28:28.097463+00:00",
+      "ticker": "BTC-EUR",
+      "fng": 19,
+      "rsi": 41.13,
+      "atr": 786.262301,
+      "invest": 96.1043,
+      "size_pct": 20.0,
+      "stop_px": 43123.213098
     }
   ],
-  "portfolio_total": 485.2407,
-  "open_positions_value": 94.7738
+  "portfolio_total": 480.3291,
+  "open_positions_value": 95.912
 }
