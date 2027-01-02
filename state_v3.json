@@ -1,30 +1,14 @@
 {
   "bot_id": "v3",
-  "capital_eur": 292.19907139141225,
-  "open_positions": {
-    "SOL-EUR": {
-      "strategy": "v4",
-      "units": 3.43080122,
-      "entry_px": 56.666,
-      "stop_px": 54.79167565263169,
-      "trail_high": 57.832,
-      "invest": 194.7994,
-      "entry_ts": "2026-12-30T06:15:41.667149+00:00",
-      "strength": 1,
-      "regime_at_entry": "neutraal",
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.5,
-      "llm_nieuws_sentiment": "neutraal",
-      "llm_reden": "LLM niet beschikbaar"
-    }
-  },
-  "total_trades": 9,
+  "capital_eur": 478.7661172126391,
+  "open_positions": {},
+  "total_trades": 10,
   "wins": 2,
   "gross_win": 33.151724639871695,
-  "gross_loss": 46.153272539313974,
-  "win_rate": 22.2222,
-  "profit_factor": 0.7183,
-  "total_return_pct": -2.8772,
+  "gross_loss": 54.385607450607125,
+  "win_rate": 20.0,
+  "profit_factor": 0.6096,
+  "total_return_pct": -4.2468,
   "trades": [
     {
       "timestamp": "2026-07-14T14:12:08.710365+00:00",
@@ -346,6 +330,25 @@
       "llm_confidence": 0.5,
       "llm_nieuws_sentiment": "neutraal",
       "llm_reden": "LLM niet beschikbaar"
+    },
+    {
+      "timestamp": "2027-01-02T06:03:23.896349+00:00",
+      "ticker": "SOL-EUR",
+      "action": "SELL",
+      "price": 54.489,
+      "position_size_pct": 38.96,
+      "position_size_eur": 194.7994,
+      "entry_price": 56.666,
+      "exit_price": 54.489,
+      "pnl_pct": -4.2261,
+      "pnl_eur": -8.2323,
+      "exit_reason": "trail_stop",
+      "regime": "neutraal",
+      "strategy": "v4",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.5,
+      "llm_nieuws_sentiment": "neutraal",
+      "llm_reden": "LLM niet beschikbaar"
     }
   ],
   "signals": [
@@ -510,6 +513,6 @@
       "block_reason": ""
     }
   ],
-  "portfolio_total": 485.6139,
-  "open_positions_value": 193.4148
+  "portfolio_total": 478.7661,
+  "open_positions_value": 0
 }
