@@ -1,27 +1,13 @@
 {
-  "capital_eur": 442.5526991074694,
-  "open_positions": {
-    "AVAX-EUR": {
-      "strategy": "v4",
-      "units": 6.33541009,
-      "entry_px": 5.2473,
-      "stop_px": 5.147101436079095,
-      "trail_high": 5.4323,
-      "invest": 33.3104,
-      "entry_ts": "2026-12-30T05:58:15.689584+00:00",
-      "strength": 0,
-      "regime_at_entry": "neutraal",
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.58
-    }
-  },
-  "total_trades": 22,
+  "capital_eur": 474.356709908591,
+  "open_positions": {},
+  "total_trades": 23,
   "wins": 5,
   "gross_win": 7.03646551494208,
-  "gross_loss": 31.17335273738575,
-  "win_rate": 22.7273,
-  "profit_factor": 0.2257,
-  "total_return_pct": -4.8503,
+  "gross_loss": 32.67976010152117,
+  "win_rate": 21.7391,
+  "profit_factor": 0.2153,
+  "total_return_pct": -5.1287,
   "trades": [
     {
       "timestamp": "2026-07-08T03:35:28.682123+00:00",
@@ -695,6 +681,23 @@
       "strategy": "v4",
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.58
+    },
+    {
+      "timestamp": "2027-01-02T05:51:23.116308+00:00",
+      "ticker": "AVAX-EUR",
+      "action": "SELL",
+      "price": 5.0301,
+      "position_size_pct": 6.66,
+      "position_size_eur": 33.3104,
+      "entry_price": 5.2473,
+      "exit_price": 5.0301,
+      "pnl_pct": -4.5223,
+      "pnl_eur": -1.5064,
+      "exit_reason": "trail_stop",
+      "regime": "neutraal",
+      "strategy": "v4",
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.58
     }
   ],
   "signals": [
@@ -1021,6 +1024,6 @@
       "block_reason": ""
     }
   ],
-  "portfolio_total": 475.7483,
-  "open_positions_value": 33.1956
+  "portfolio_total": 474.3567,
+  "open_positions_value": 0
 }
