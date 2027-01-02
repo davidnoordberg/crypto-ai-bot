@@ -1147,6 +1147,50 @@
       "entry_blocked": true,
       "llm_beslissing": "NIETS",
       "llm_confidence": 0.78
+    },
+    {
+      "timestamp": "2027-01-02T01:43:07.324948+00:00",
+      "ticker": "BTC-EUR",
+      "fng": 12,
+      "rsi": 36.74,
+      "atr": 824.508871,
+      "size_pct": 30.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.72
+    },
+    {
+      "timestamp": "2027-01-02T01:43:07.324948+00:00",
+      "ticker": "ETH-EUR",
+      "fng": 12,
+      "rsi": 42.97,
+      "atr": 29.006984,
+      "size_pct": 30.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.72
+    },
+    {
+      "timestamp": "2027-01-02T01:43:07.324948+00:00",
+      "ticker": "SOL-EUR",
+      "fng": 12,
+      "rsi": 40.92,
+      "atr": 1.161834,
+      "size_pct": 30.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.72
+    },
+    {
+      "timestamp": "2027-01-02T01:43:07.324948+00:00",
+      "ticker": "DOGE-EUR",
+      "fng": 12,
+      "rsi": 31.21,
+      "atr": 0.000874,
+      "size_pct": 30.0,
+      "entry_blocked": true,
+      "llm_beslissing": "NIETS",
+      "llm_confidence": 0.78
     }
   ]
 }
